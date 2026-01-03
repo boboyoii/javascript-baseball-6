@@ -8,4 +8,5 @@ export const PROGRESS_MESSAGE = Object.freeze({
 export const ERROR_MESSAGE = Object.freeze({
   INVLAID_LENGTH: '[ERROR] 숫자는 3개 입력해야 합니다.',
   INVALID_RANGE: '[ERROR] 1-9 범위 내 숫자여야 합니다.',
+  INVALID_RESTART_OR_END: '[ERROR] 재시작은 1, 종료는 2 입니다.',
 });
