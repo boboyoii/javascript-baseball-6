@@ -8,10 +8,13 @@ class App {
   async play() {
     OutputView.openingPrint();
     this.baseBall = new BaseBall();
-    const numbers = await InputView.inputNumber();
 
-    const result = this.baseBall.getResult(numbers.trim());
-    OutputView.resultPrint(result);
+    while (true) {
+      const numbers = await InputView.inputNumber();
+      const result = this.baseBall.getResult(numbers.trim());
+      OutputView.resultPrint(result);
+      if (result.finish) return;
+    }
   }
 }
 
