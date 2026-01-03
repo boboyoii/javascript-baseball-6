@@ -1,14 +1,16 @@
-import NumbersBaseball from './model/NumbersBaseball.js';
+import BaseBall from './model/BaseBall.js';
 import InputView from './view/InputView.js';
 import OutputView from './view/OutputView.js';
 
 class App {
-  numbers;
+  baseBall;
 
   async play() {
     OutputView.openingPrint();
-    this.numbers = new NumbersBaseball();
+    this.baseBall = new BaseBall();
     const numbers = await InputView.inputNumber();
+
+    const result = this.baseBall.getResult(numbers.trim());
   }
 }
 

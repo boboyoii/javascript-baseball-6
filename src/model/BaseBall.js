@@ -16,11 +16,22 @@ class BaseBall {
 
   getResult(numbers) {
     this.#validate(numbers);
+    const result = this.#calculate(numbers);
   }
 
   #validate(numbers) {
     Validator.isValidLength(numbers);
     Validator.isValidRange(numbers);
+  }
+
+  #calculate(numbers) {
+    const result = { ball: 0, strike: 0 };
+    [...numbers].map(Number).forEach((number, idx) => {
+      if (!this.#numbers.includes(number)) return;
+      if (number === this.#numbers[idx]) return (result.strike += 1);
+      result.ball += 1;
+    });
+    return result;
   }
 }
 
