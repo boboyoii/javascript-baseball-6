@@ -2,3 +2,7 @@ export const PROGRESS_MESSAGE = Object.freeze({
   OPENING: '숫자 야구 게임을 시작합니다.',
   INPUT_NUMBERS: '숫자를 입력해주세요 : ',
 });
+
+export const ERROR_MESSAGE = Object.freeze({
+  INVLAID_LENGTH: '[ERROR] 숫자는 3개 입력해야 합니다.',
+});
