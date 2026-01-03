@@ -20,6 +20,7 @@ class BaseBall {
 
   #validate(numbers) {
     Validator.isValidLength(numbers);
+    Validator.isValidRange(numbers);
   }
 }
 
