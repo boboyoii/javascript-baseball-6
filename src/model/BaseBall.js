@@ -17,6 +17,11 @@ class BaseBall {
   getResult(numbers) {
     this.#validate(numbers);
     const result = this.#calculate(numbers);
+
+    if (result.strike === 3) result.finish = true;
+    else result.finish = false;
+
+    return result;
   }
 
   #validate(numbers) {
