@@ -7,13 +7,18 @@ class App {
 
   async play() {
     OutputView.openingPrint();
+
     this.baseBall = new BaseBall();
 
     while (true) {
       const numbers = await InputView.inputNumber();
       const result = this.baseBall.getResult(numbers.trim());
       OutputView.resultPrint(result);
-      if (result.finish) return;
+
+      if (result.finish) {
+        const answer = await InputView.inputRestartOrEnd();
+        return;
+      }
     }
   }
 }
