@@ -11,6 +11,7 @@ class App {
     const numbers = await InputView.inputNumber();
 
     const result = this.baseBall.getResult(numbers.trim());
+    OutputView.resultPrint(result);
   }
 }
 
